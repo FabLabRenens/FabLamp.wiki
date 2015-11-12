@@ -1,1 +1,9 @@
-Welcome to the FabLamp wiki!
+Ce wiki décrit les étapes nécessaires à la fabrication de la FabLamp, une petite lampe développée dans le but d'explorer les potentiels d'un FabLab au travers de ses différents outils...
+
+_TODO photo modèle final_
+
+### Sommaire
+* [Le projet](https://github.com/FabLabChene20/FabLamp/wiki/Le-projet)
+* [Liste du matériel](https://github.com/FabLabChene20/FabLamp/wiki/Liste-du-mat%C3%A9riel)
+* [L'électronique](https://github.com/FabLabChene20/FabLamp/wiki/L'%C3%A9lectronique)
+* [Le modèle](https://github.com/FabLabChene20/FabLamp/wiki/Le-mod%C3%A8le)
