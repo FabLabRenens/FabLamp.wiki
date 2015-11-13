@@ -2,9 +2,9 @@ Cette page liste le matériel essentiel à la construction de la FabLamp.
 
 Pour les parties structurantes du modèle :
 - **Un gobelet** (plastique fin blanc ou transparent)
-- **Une 'molette'** (imprimé en 3D)
-- **Une base** (MDF découpée à la laser)
-- **Un petit abat-jour** (papier découpé à la laser)
+- **Une 'molette'** (imprimée en 3D)
+- **Une base** (MDF découpé à la laser)
+- **+ Un petit abat-jour** (papier découpé à la laser)
 
 Côté électronique :
 - **Un porte-piles** (2xAAA)
