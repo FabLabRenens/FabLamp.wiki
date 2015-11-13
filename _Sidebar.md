@@ -3,3 +3,4 @@
 * [Liste du matériel](https://github.com/FabLabChene20/FabLamp/wiki/Liste-du-mat%C3%A9riel)
 * [L'électronique](https://github.com/FabLabChene20/FabLamp/wiki/L'%C3%A9lectronique)
 * [Le modèle](https://github.com/FabLabChene20/FabLamp/wiki/Le-mod%C3%A8le)
+* [L'assemblage](https://github.com/FabLabChene20/FabLamp/wiki/L'assemblage)
