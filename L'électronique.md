@@ -2,7 +2,7 @@
 La préparation de certains composants est essentiel afin que la FabLamp puisse fonctionner correctement...
 
 Le premier concerné est certainement l'ATtiny85 !    
-Il s'agit d'un microcontrôleur, un élément électronique programmable. Comme une platine Arduino donc, à la différence qu'il est moins puissant (largement assez cependant pour le simple fonctionnement de notre lampe ;-) ) et très peu coûteux.    
+Il s'agit d'un microcontrôleur, un élément électronique programmable. Comme le microcontrôleur de la platine Arduino donc, à la différence qu'il est moins puissant (largement assez cependant pour le simple fonctionnement de notre lampe ;-) ) et très peu coûteux.    
 Servant à embarquer les instructions de contrôle de la lampe, c'est lui qui va effectuer la passerelle entre les différents autres composants et régir leurs interactions (changer les couleurs de la LED à la variation du potentiomètre dans ce cas).
 
 La démarche pour programmer l'ATtiny85 est la suivante : 
