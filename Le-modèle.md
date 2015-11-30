@@ -1,6 +1,7 @@
 La FabLamp est composée de trois parties principales.
 
 ### Le gobelet
+![Gobelet](https://github.com/FabLabChene20/fablabchene20.github.io/blob/master/images/FabLamp/eclate_gobelet.png width="200" "Gobelet")
 C'est le seul élément à trouver dans le commerce.
 _TODO Photo_    
 En venant directement se clipser sur partie haute de la molette, il englobe les parties électroniques de la lampe.    
