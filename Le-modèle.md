@@ -1,27 +1,37 @@
 La FabLamp est composée de trois parties principales.
 
 ### Le gobelet
-![Gobelet](https://github.com/FabLabChene20/fablabchene20.github.io/blob/master/images/FabLamp/eclate_gobelet.png width="200" "Gobelet")
-C'est le seul élément à trouver dans le commerce.
-_TODO Photo_    
-En venant directement se clipser sur partie haute de la molette, il englobe les parties électroniques de la lampe.    
-Nous l'avons préféré blanc opaque afin qu'il agisse comme une sorte de diffuseur, qu'il mélange les canaux de couleur émient par la LED de la manière la plus homogène possible.
+<img src="https://github.com/FabLabChene20/fablabchene20.github.io/blob/master/images/FabLamp/eclate_gobelet.png" width="300">    
+Nous l'avons préféré blanc opaque afin qu'il agisse comme une sorte de diffuseur, qu'il mélange les canaux de couleur émient par la LED de la manière la plus homogène possible.   
+En venant directement se clipser sur partie haute de la molette, le gobelet englobe les parties électroniques de la lampe.    
+
+S'agissant du seul élément à trouver dans le commerce, il se peut que vous ayez à modifier le modèle 3D qui suit pour l'adapter aux bonnes dimensions...  
+Pour référence, le gobelet que nous utilisons dans ce premier modèle de lampe fait 0.2l, ~10cm de hauteur de tronc de cône, ~69mm pour le diamètre de la grande base et ~45mm pour le diamètre de la petite.  
+
+<img src="https://github.com/FabLabChene20/fablabchene20.github.io/blob/master/images/FabLamp/photo_gobelet.png" width="300">
 
 ### La 'molette'
+<img src="https://github.com/FabLabChene20/fablabchene20.github.io/blob/master/images/FabLamp/eclate_molette.png" width="300">  
 Il s'agit de la partie centrale de la lampe.    
 Le modèle 3D est dessiné dans le logiciel libre [OpenSCAD](http://www.openscad.org/).    
 _TODO Screen_    
 _+ lien source_    
 
-Le modèle STL est ensuite imprimé en 3D. Nos premières réalisations ont été fabriquées en PLA transparent ou blanc (Testé sur μDelta, GigaBot et Ultimaker 2 pour les modèles d'imprimante 3D).
+Le fichier STL est ensuite imprimé en 3D. Nos premières réalisations ont été fabriquées en PLA transparent ou blanc (Testé sur μDelta, GigaBot et Ultimaker 2 pour les modèles d'imprimante 3D).
+
+<img src="https://github.com/FabLabChene20/fablabchene20.github.io/blob/master/images/FabLamp/photo_molette.png" width="300">
 
 ### La base
+<img src="https://github.com/FabLabChene20/fablabchene20.github.io/blob/master/images/FabLamp/eclate_base.png" width="300">  
 La base de la lampe est composée de deux plaques de MDF de 5mm d'épaisseur.    
 _TODO Screen_    
 _+ lien source_ 
+
+<img src="https://github.com/FabLabChene20/fablabchene20.github.io/blob/master/images/FabLamp/photo_base.png" width="300">
 
 ### + L'abat-jour
 Il s'agit d'un petit voile en papier découpé au laser.
 _TODO Photo_    
 _+ lien source et calcul _    
-Ce petit abat-jour vient envelopper le gobelet.
+Ce petit abat-jour vient envelopper le gobelet.  
+<img src="https://github.com/FabLabChene20/fablabchene20.github.io/blob/master/images/FabLamp/photo_abat.png" width="300">
