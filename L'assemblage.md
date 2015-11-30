@@ -9,7 +9,7 @@ Le potentiomètre doit avoir la tête vers le bas et son bouton rotatif doit sor
 Les fils peuvent contourner pour atteindre la breadboard.
   3. Il faut désormais joindre la molette et son électronique à la base.  
 Le potentiomètre sert d'axe central à la lampe en s'emboîtant dans le MDF.  
-Attention de bien veiller a être en face du méplat et, au besoin, d’exercer une pression sur le potentiomètre lorsqu'il est enfilé (cela évite de forcer sur ses pattes).
+Attention de bien veiller à être en face du méplat et, au besoin, d’exercer une pression sur le potentiomètre lorsqu'il est enfilé (cela évite de forcer sur ses pattes).
   4. La base étant bien tenue, il reste à installer le gobelet.  
 Il se glisse dans la partie rainurée haute de la molette.
 Trois ergots servent à le clipser. Il est parfois nécessaire d'avoir recours à un petit pic ou un tournevis plat pour bien qu'il s’insère.
