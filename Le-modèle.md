@@ -8,7 +8,7 @@ Nous l'avons préféré blanc opaque afin qu'il agisse comme une sorte de diffus
 
 ### La 'molette'
 Il s'agit de la partie centrale de la lampe.    
-Le modèle 3D est dessiné dans le logiciel libre OpenSCAD.    
+Le modèle 3D est dessiné dans le logiciel libre [OpenSCAD](http://www.openscad.org/).    
 _TODO Screen_    
 _+ lien source_    
 
