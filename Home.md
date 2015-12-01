@@ -1,7 +1,5 @@
-## FabLamp
-**Une petite lampe à construire soi-même avec les moyens du FabLab !**    
-
-![FabLamp](https://github.com/FabLabChene20/fablabchene20.github.io/blob/master/images/FabLamp/fablamp.png "Image FabLamp")
+![FabLamp](https://github.com/FabLabChene20/fablabchene20.github.io/blob/master/images/FabLamp/fablamp.png "Image FabLamp")  
+**Une petite lampe à construire soi-même avec les moyens du FabLab !**  
 
 Ce wiki décrit les étapes nécessaires à la fabrication de la FabLamp, une petite lampe développée dans le but d'explorer les potentiels d'un FabLab au travers de ses différents outils...
 
