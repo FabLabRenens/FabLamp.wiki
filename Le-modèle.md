@@ -1,5 +1,5 @@
-La FabLamp est composée de trois parties principales.
-
+<img src="https://github.com/FabLabChene20/fablabchene20.github.io/blob/master/images/FabLamp/parties.gif" width="300">  
+La FabLamp est composée de trois parties principales.  
 ### Le gobelet
 <img src="https://github.com/FabLabChene20/fablabchene20.github.io/blob/master/images/FabLamp/eclate_gobelet.png" width="300">    
 Nous l'avons préféré blanc opaque afin qu'il agisse comme une sorte de diffuseur, qu'il mélange les canaux de couleur émient par la LED de la manière la plus homogène possible.   
