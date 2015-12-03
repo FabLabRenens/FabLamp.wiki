@@ -24,8 +24,8 @@ Le fichier STL est ensuite imprimé en 3D. Nos premières réalisations ont ét�
 ### La base
 <img src="https://github.com/FabLabChene20/fablabchene20.github.io/blob/master/images/FabLamp/eclate_base.png" width="300">  
 La base de la lampe est composée de deux plaques de MDF de 5mm d'épaisseur.    
-_TODO Screen_    
-_+ lien source_ 
+Les sources du modèle 2D sont disponibles [ici](https://github.com/FabLabChene20/FabLamp/tree/master/Mod%C3%A8le). 
+Elles sont ensuite découpées au laser et collées entre elles.  
 
 <img src="https://github.com/FabLabChene20/fablabchene20.github.io/blob/master/images/FabLamp/photo_base.png" width="300">
 
