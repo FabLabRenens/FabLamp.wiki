@@ -19,4 +19,4 @@ Cette dernière étape de documentation nous permet de diffuser le projet afin q
     
 Nous espérons que vous aurez autant de plaisir à construire et bidouiller cette lampe que nous en avons eu à la concevoir.  
 
-**Richard T. et Jonathan F-L.**
+**Richard T. et Jonathan F-L. ([FabLab Chêne 20](http://www.fablab-chene20.ch/))**
