@@ -35,10 +35,9 @@ Concernant cette partie, pour que le bouton du potentiomètre puisse ensuite êt
 <img src="https://github.com/FabLabChene20/fablabchene20.github.io/blob/master/images/FabLamp/eclate_abat_jour.png" width="300">  
 Il s'agit d'un petit voile en papier, découpé au laser.
 Ce petit abat-jour vient envelopper le gobelet.  
-L'idée était qu'il puisse être personnalisé à la découpe pour ajourer certains motifs 
-
-<img src="https://github.com/FabLabChene20/fablabchene20.github.io/blob/master/images/FabLamp/motif.png" width="500">  
-_Exemple avec un nuage de perforations aléatoires_  
-
+L'idée était qu'il puisse être personnalisé à la découpe pour ajourer certains motifs.  
 Le gabarit de base se trouve [là](https://github.com/FabLabChene20/FabLamp/tree/master/Mod%C3%A8le).   
-<img src="https://github.com/FabLabChene20/fablabchene20.github.io/blob/master/images/FabLamp/photo_abat.png" width="300">
+
+<img src="https://github.com/FabLabChene20/fablabchene20.github.io/blob/master/images/FabLamp/photo_abat.png" width="300">  
+<img src="https://github.com/FabLabChene20/fablabchene20.github.io/blob/master/images/FabLamp/motif.png" width="600">  
+_Exemple avec un nuage de perforations aléatoires_  
