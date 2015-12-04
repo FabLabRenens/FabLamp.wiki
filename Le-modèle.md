@@ -14,9 +14,7 @@ Pour référence, le gobelet que nous utilisons dans ce premier modèle de lampe
 <img src="https://github.com/FabLabChene20/fablabchene20.github.io/blob/master/images/FabLamp/eclate_molette.png" width="300">  
 Il s'agit de la partie centrale de la lampe.    
 Le modèle 3D est dessiné dans le logiciel libre [OpenSCAD](http://www.openscad.org/).    
-_TODO Screen_    
-_+ lien source_    
-
+Les [sources]() sont présentes dans le répertoire du projet.  
 Le fichier STL est ensuite imprimé en 3D. Nos premières réalisations ont été fabriquées en PLA transparent ou blanc (Testé sur μDelta, GigaBot et Ultimaker 2 pour les modèles d'imprimante 3D).
 
 <img src="https://github.com/FabLabChene20/fablabchene20.github.io/blob/master/images/FabLamp/photo_molette.png" width="300">
