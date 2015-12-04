@@ -17,5 +17,13 @@ Trois ergots servent à le clipser. Il est parfois nécessaire d'avoir recours �
 
 Votre FabLamp est prête !
 
-Molette et gobelet font donc tronc commun. Il suffit alors de les tourner pour faire varier le potentiomètre et changer la lumière...
+<img src="https://github.com/FabLabChene20/fablabchene20.github.io/blob/master/images/FabLamp/fablamp_01.png" width="600"> 
+
+Molette et gobelet font donc tronc commun.  
+Il suffit alors de les tourner pour faire varier le potentiomètre et changer la lumière...
+
+<img src="https://github.com/FabLabChene20/fablabchene20.github.io/blob/master/images/FabLamp/fablamp_02.png" width="600">  
+<img src="https://github.com/FabLabChene20/fablabchene20.github.io/blob/master/images/FabLamp/fablamp_03.png" width="600">  
+<img src="https://github.com/FabLabChene20/fablabchene20.github.io/blob/master/images/FabLamp/fablamp_04.png" width="600">  
+<img src="https://github.com/FabLabChene20/fablabchene20.github.io/blob/master/images/FabLamp/fablamp_05.png" width="600"> 
 
