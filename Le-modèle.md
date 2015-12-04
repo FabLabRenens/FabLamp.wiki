@@ -14,7 +14,7 @@ Pour référence, le gobelet que nous utilisons dans ce premier modèle de lampe
 <img src="https://github.com/FabLabChene20/fablabchene20.github.io/blob/master/images/FabLamp/eclate_molette.png" width="300">  
 Il s'agit de la partie centrale de la lampe.    
 Le modèle 3D est dessiné dans le logiciel libre [OpenSCAD](http://www.openscad.org/).    
-Les [sources]() sont présentes dans le répertoire du projet.  
+Les [sources](https://github.com/FabLabChene20/FabLamp/tree/master/Mod%C3%A8le) sont présentes dans le répertoire du projet.  
 Le fichier STL est ensuite imprimé en 3D. Nos premières réalisations ont été fabriquées en PLA transparent ou blanc (Testé sur μDelta, GigaBot et Ultimaker 2 pour les modèles d'imprimante 3D).
 
 <img src="https://github.com/FabLabChene20/fablabchene20.github.io/blob/master/images/FabLamp/photo_molette.png" width="300">
@@ -27,10 +27,18 @@ Elles sont ensuite découpées au laser et collées entre elles.
 
 <img src="https://github.com/FabLabChene20/fablabchene20.github.io/blob/master/images/FabLamp/photo_base.png" width="300">
 
+Concernant cette partie, pour que le bouton du potentiomètre puisse ensuite être rentré et faire corps avec le bas de la plaque, il vous suffit de faire un petit méplat (à la lime) sur l'axe du composant et de réduire sa taille (à la scie) :
+
+<img src="https://github.com/FabLabChene20/fablabchene20.github.io/blob/master/images/FabLamp/potentiometre.png" width="300"> 
+
 ### + L'abat-jour
 <img src="https://github.com/FabLabChene20/fablabchene20.github.io/blob/master/images/FabLamp/eclate_abat_jour.png" width="300">  
 Il s'agit d'un petit voile en papier, découpé au laser.
-_TODO Photo_    
-_+ lien source et calcul _    
 Ce petit abat-jour vient envelopper le gobelet.  
+L'idée était qu'il puisse être personnalisé à la découpe pour ajourer certains motifs 
+
+<img src="https://github.com/FabLabChene20/fablabchene20.github.io/blob/master/images/FabLamp/motif.png" width="500">  
+_Exemple avec un nuage de perforations aléatoires_  
+
+Le gabarit de base se trouve [là](https://github.com/FabLabChene20/FabLamp/tree/master/Mod%C3%A8le).   
 <img src="https://github.com/FabLabChene20/fablabchene20.github.io/blob/master/images/FabLamp/photo_abat.png" width="300">
