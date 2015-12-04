@@ -11,3 +11,7 @@ Pour effectuer sa configuration et lui envoyer le [programme de la lampe](https:
 Le système électronique de la lampe est composé sur la base d'une mini-breadboard (170 trous) afin de permettre un assemblage aisé du circuit et de l'intégrer ensuite dans la molette de la lampe.
 
 _TODO photo breadboard vide_
+
+
+![Circuit](https://github.com/FabLabChene20/fablabchene20.github.io/blob/master/images/FabLamp/circuit.png "Circuit")
+![Potentiometre](https://github.com/FabLabChene20/fablabchene20.github.io/blob/master/images/FabLamp/zoom_potentiometre.png "Zoom Potentiomètre Interrupteur")
