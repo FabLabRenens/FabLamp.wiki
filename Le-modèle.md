@@ -30,7 +30,8 @@ Elles sont ensuite découpées au laser et collées entre elles.
 <img src="https://github.com/FabLabChene20/fablabchene20.github.io/blob/master/images/FabLamp/photo_base.png" width="300">
 
 ### + L'abat-jour
-Il s'agit d'un petit voile en papier découpé au laser.
+<img src="https://github.com/FabLabChene20/fablabchene20.github.io/blob/master/images/FabLamp/eclate_abat_jour.png" width="300">  
+Il s'agit d'un petit voile en papier, découpé au laser.
 _TODO Photo_    
 _+ lien source et calcul _    
 Ce petit abat-jour vient envelopper le gobelet.  
