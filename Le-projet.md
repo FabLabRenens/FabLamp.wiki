@@ -1,5 +1,5 @@
 ### L'histoire du projet
-Invités par [#bepog](http://www.bepog.ch/) à faire découvrir un FabLab à des enfants de 9° HamoS de l'école de Nyon (VD) le 12 novembre 2015 à l'occasion de la [Journée 'Oser tous les Métiers'](http://www.vd.ch/themes/etat-droit-finances/egalite/egalite-entre-femmes-et-hommes/formation-et-enseignement/journee-oser-tous-les-metiers-jom/), nous avons voulu les faire participer à la conception et à la réalisation d'une lampe emblématique de nos temps modernes.
+Invités par [#bepog](http://www.bepog.ch/) à faire découvrir un FabLab à des enfants de 9° HarmoS de l'école de Nyon (VD) le 12 novembre 2015 à l'occasion de la [Journée 'Oser tous les Métiers'](http://www.vd.ch/themes/etat-droit-finances/egalite/egalite-entre-femmes-et-hommes/formation-et-enseignement/journee-oser-tous-les-metiers-jom/), nous avons voulu les faire participer à la conception et à la réalisation d'une lampe emblématique de nos temps modernes.
 
 ### La démarche
 Nous avons désiré constituer un kit à monter soi-même afin que les enfants puissent appréhender le fonctionnement de cet objet un peu spécial...  
