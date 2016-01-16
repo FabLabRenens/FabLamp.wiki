@@ -1,5 +1,8 @@
 Cette page liste le **matériel** essentiel à la construction de la FabLamp et ses _références d'achat_.
 
+Outils : 
+ - **Fer à souder** (avec de l'étain...)
+
 Pour les parties structurantes du modèle :
 - **Un gobelet** (plastique fin blanc ~2dl)
 - **Une 'molette'** (imprimée en 3D)
