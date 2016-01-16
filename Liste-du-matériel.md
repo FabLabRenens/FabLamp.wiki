@@ -3,6 +3,8 @@ Cette page liste le **matériel** essentiel à la construction de la FabLamp et 
 Outils : 
  - **Fer à souder** (avec de l'étain...)
  - **Arduino** pour programmer le ATtiny85
+ - **Découpeuse laser**
+ - **Colle à bois**
 
 Pour les parties structurantes du modèle :
 - **Un gobelet** (plastique fin blanc ~2dl)
